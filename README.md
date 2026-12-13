@@ -109,6 +109,7 @@ The market exhibits a distinct **dual dynamic**: it is **highly concentrated at 
 | [Google Gemini Vision](https://ai.google.dev/gemini-api/docs/vision) | Alphabet (~$2.2T+ Market Cap) | Multimodal reasoning across high-res images and video sequences. | Starting at $0.10/1M input tokens (Gemini 2.0 Flash pay-as-you-go) | Free forever on Google AI Studio: 15 RPM, 1M TPM, 1,500 RPD (Flash multimodal tier) | `apiKey` | Yes | Yes |
 | [OpenAI Vision](https://platform.openai.com/docs/vision) | ~$850B+ Valuation (~$50B+ ARR) | GPT-4o multimodal image analysis, OCR, visual reasoning. | Starting at $0.15/1M input tokens + $0.001275/standard low-res tile (GPT-4o mini) | Pay-as-you-go ($5 min deposit); no recurring free tier | `apiKey` | Yes | Yes |
 | [Hugging Face Inference](https://huggingface.co/docs/inference-endpoints) | ~$4.5B Valuation (~$100M ARR) | Llava, Bakllava, and open vision models on shared/dedicated infra. | Dedicated endpoints start at $0.06/hour (CPU) to $0.60+/hour (GPU); PRO plan $9/month | Serverless inference free tier provides ~$0.10/mo in inference credits (rate-limited, hard stop when exhausted) | `apiKey` | Yes | Unknown |
+| [Muart API](https://muart.ai/docs) | Indie / Startup | Unified multimodal AI media API gateway & remote MCP server (`https://muart.ai/mcp`) for image, video, and audio generation | Pay-as-you-go (Credits) | Non-expiring credit packs, $0 refund on failed runs | API Key (Bearer) | Yes | Yes |
 
 **Back to Index** 👆
 
