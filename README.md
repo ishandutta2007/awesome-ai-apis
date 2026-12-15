@@ -165,6 +165,7 @@ For developers seeking full data sovereignty, zero egress costs, or on-premises 
 | API | Company Size (Valuation / ARR) | Description | Pricing | Free Tier / Trial Limits | Auth | HTTPS | CORS |
 |-----|-------------------------------|-------------|---------|--------------------------|------|-------|------|
 | [Hugging Face Hub](https://huggingface.co/docs/hub/en/api) | ~$4.5B Valuation (~$100M ARR) | 1M+ open models and datasets for NLP, audio, vision, and tabular data. | Free community hosting; PRO user tier at $9/month | Free forever: 1,000 API requests per 5-min window, 5,000 resolver/download requests per 5-min window | `apiKey` (opt) | Yes | Yes |
+| [Health Vietnam](https://healthvietnam.com/en/ai-agent) | Open-Source (CC BY 4.0) | Evidence-based 8-language health search, medical knowledge graph (`/api/graph.json`), 37 stateless clinical calculators, OpenAPI 3.1, and zero-auth Streamable HTTP Remote MCP (`https://healthvietnam.com/mcp`). | Free forever ($0) | Unlimited public read-only access (no account, no API key, no credit card) | `No` | Yes | Yes |
 
 **Back to Index** 👆
 
