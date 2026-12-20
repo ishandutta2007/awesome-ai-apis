@@ -155,6 +155,7 @@ For developers seeking full data sovereignty, zero egress costs, or on-premises 
 | [FastChat](https://github.com/lm-sys/FastChat) | Apache-2.0 | Multi-model serving and evaluation platform | Multi-GPU / CPU | Powers the LMSYS Chatbot Arena; distributed serving with OpenAI-compatible REST endpoints |
 | [Qdrant](https://github.com/qdrant/qdrant) | Apache-2.0 | Open-source vector database & search engine | CPU, RAM, optional disk-backed storage | Rust-powered vector indexing, payload-based filtering, gRPC/REST APIs, distributed clustering |
 | [Chroma](https://github.com/chroma-core/chroma) | Apache-2.0 | AI-native open-source embedding database | Lightweight CPU / In-memory | Python/JS native client, document chunking, full-text & vector hybrid search, built-in embedding adapters |
+| [ai-panel](https://github.com/ai-dashboad/ai-panel) | MIT | Self-hosted AI API gateway and token relay | CPU / Docker | OpenAI- and Anthropic-compatible endpoints, upstream key pooling with failover, RPM/TPM rate limits, prepaid usage billing |
 
 **Back to Index** 👆
 
