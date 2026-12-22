@@ -97,6 +97,7 @@ The market exhibits a distinct **dual dynamic**: it is **highly concentrated at 
 | [OpenAI TTS/Whisper](https://platform.openai.com/docs/api-reference/audio) | ~$850B+ Valuation (~$50B+ ARR) | Text-to-speech, speech-to-text (Whisper). | Whisper STT at $0.006/minute ($0.36/hour); TTS starting at $0.015/1k characters | Pay-as-you-go ($5 min deposit); no recurring free tier | `apiKey` | Yes | Yes |
 | [ElevenLabs](https://elevenlabs.io/docs/api-reference) | ~$22B Valuation (~$600M ARR) | Ultra-realistic voice cloning, text-to-speech, and audio isolation. | Paid starter plan at $5/month (first month $1) for 30,000 characters | Free forever tier: 10,000 characters/month (~10 mins audio), non-commercial attribution required, 3 custom voices | `apiKey` | Yes | Yes |
 | [Deepgram](https://developers.deepgram.com/docs) | ~$250M Valuation (~$35M ARR) | High-accuracy real-time STT with diarization & TTS. | Pre-recorded STT starting at $0.0043/min; streaming at $0.0048/min; TTS at $0.015/1k characters | $200 free trial credits upon sign-up (no credit card required, up to 150 concurrent streams) | `apiKey` | Yes | Yes |
+| [60db](https://docs.60db.ai/introduction) | Not disclosed | Text-to-speech in 30 languages, speech-to-text in 40+ languages with diarization, and voice cloning. | Paid plans from $6/month for 120,000 credits (1 credit = 1 text-to-speech character) | Free plan: 3,000 credits/month | `apiKey` | Yes | Yes |
 
 **Back to Index** 👆
 
