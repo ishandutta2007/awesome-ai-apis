@@ -140,6 +140,7 @@ The market exhibits a distinct **dual dynamic**: it is **highly concentrated at 
 **Back to Index** 👆
 
 ---
+| [TrackDealSignal Benchmarks & MCP](https://www.trackdealsignal.com/api/public/benchmarks) | Independent (Bootstrapped) | Read-only JSON API and Streamable HTTP MCP server exposing B2B SaaS auto-renewal notice-window benchmarks across 200+ vendors (CC BY 4.0). | Free public API (no key) | Unlimited read-only benchmark & MCP calls | `No` | Yes | Yes |
 
 ## Open-Source AI & Self-Hosted APIs 🌐
 
